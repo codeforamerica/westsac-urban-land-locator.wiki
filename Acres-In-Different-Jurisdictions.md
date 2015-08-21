@@ -1,0 +1,1 @@
+Originally Acres was designed and implemented in partnership with the City of West Sacramento and with that jurisdiction in mind specifically. At the same time, the software itself is nearly location agnostic.
