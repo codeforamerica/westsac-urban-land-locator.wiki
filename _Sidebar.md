@@ -1,3 +1,3 @@
-0Data that Acres accepts currently
-0Potential Future Directions for the Product
-0Promoting Acres in New Jurisdictions 
+1Data that Acres accepts currently
+1Potential Future Directions for the Product
+1Promoting Acres in New Jurisdictions 
